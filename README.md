@@ -116,16 +116,6 @@ I like taking an idea from a random thought all the way to something live on the
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=adarshpatil-07&theme=dark&background=0d1117&ring=58aab0&fire=58aab0&currStreakLabel=58aab0&hide_border=true" height="170" alt="Streak Stats" />
   
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adarshpatil-07&bg_color=0d1117&color=58aab0&line=58aab0&point=ffffff&area=true&area_color=58aab0&hide_border=true" width="100%" alt="Activity Graph" />
-</p>
-
-<p align="center">
-  <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="64" alt="YOLO"/>
-  <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="64" alt="Pull Shark"/>
-  <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="64" alt="Quickdraw"/>
-</p>
-
 ---
 
 ## 📬 Say Hi
