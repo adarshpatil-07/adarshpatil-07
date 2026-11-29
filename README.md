@@ -27,7 +27,7 @@
 
 ---
 
-## 01 / 👋 Hey, I'm Adarsh
+## Hey, I'm Adarsh
 
 Computer Engineering student from Nagpur. I build full-stack stuff, mess around with AI agents, and try to contribute to open source whenever I can.
 
@@ -40,7 +40,7 @@ I like taking an idea from a random thought all the way to something live on the
 
 ---
 
-## 02 / 💻 Tech Stack
+## 💻 Tech Stack
 
 **Languages**
 
@@ -94,7 +94,7 @@ I like taking an idea from a random thought all the way to something live on the
 
 ---
 
-## 03 / 🚀 Stuff I've Built
+## 🚀 Stuff I've Built
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -105,7 +105,7 @@ I like taking an idea from a random thought all the way to something live on the
 
 ---
 
-## 04 / 📊 GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
   <a href="https://gitshine.com/stats/adarshpatil-07">
@@ -128,7 +128,7 @@ I like taking an idea from a random thought all the way to something live on the
 
 ---
 
-## 05 / 📬 Say Hi
+## 📬 Say Hi
 
 Got an open source idea, a project to build, or just want to talk books, philosophy or chess? Ping me on [LinkedIn](https://www.linkedin.com/in/adarshpatil07/), [X](https://x.com/AdarshBuilds07) or [email](mailto:adarshpatil.tech07@gmail.com).
 
