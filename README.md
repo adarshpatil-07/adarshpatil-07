@@ -40,7 +40,7 @@ I like taking an idea from a random thought all the way to something live on the
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -94,7 +94,7 @@ I like taking an idea from a random thought all the way to something live on the
 
 ---
 
-## 🚀 Stuff I've Built
+## Stuff I've Built
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -105,7 +105,7 @@ I like taking an idea from a random thought all the way to something live on the
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <a href="https://gitshine.com/stats/adarshpatil-07">
