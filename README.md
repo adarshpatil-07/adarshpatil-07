@@ -4,7 +4,7 @@
  <width="100%" alt="Adarsh Patil Banner" />
  </p>
 
-<h1 align="center">Adarsh Patil</h1
+<h1 align="center">Adarsh Patil</h1>
 
 <p align="center">
   <a href="https://gitshine.com/stats/adarshpatil-07">
