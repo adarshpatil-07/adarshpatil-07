@@ -24,6 +24,7 @@
   <a href="https://codeforces.com/profile/adarshpatil.tech07"><img src="https://img.shields.io/badge/Codeforces-0d1117?style=for-the-badge&logo=codeforces&logoColor=1F8ACB" alt="Codeforces" /></a>
   <a href="https://x.com/AdarshBuilds07"><img src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
+
 ---
 
 ## Hey, I'm Adarsh
