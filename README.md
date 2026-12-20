@@ -94,14 +94,16 @@ I like taking an idea from a random thought all the way to something live on the
 
 ---
 
-## Stuff I've Built
+### Selected Projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**adarshpatil-dev**](https://github.com/adarshpatil-07/adarshpatil-dev) | My portfolio site | `TypeScript` `React` `Tailwind` |
-| [**ui-inspirations**](https://github.com/adarshpatil-07/ui-inspirations) | A pile of UI components and design ideas I like | `HTML` `CSS` |
-| [**miyuki**](https://github.com/adarshpatil-07/miyuki) | A snowy, Japanese-inspired world with ambient sounds | `HTML` `CSS` `JS` |
-| **Ask Kafka** | Chat with Kafka, Dostoevsky or Marcus Aurelius, powered by books you upload | `FastAPI` `RAG` `Python` |
+| Project | Description | Stack |
+|:--|:--|:--|
+| [**NutriScan**](https://github.com/adarshpatil-07/NutriScan-An-AI-Assisted-Smart-Food-Label-Scanner) | AI-assisted food label and ingredient analysis | Next.js, TypeScript, AI |
+| [**SelfHeal Agent**](https://github.com/adarshpatil-07/selfheal-agent) | Agentic system for investigating failures and verifying service recovery | Python, FastAPI, Docker |
+| [**Portfolio**](https://github.com/adarshpatil-07/adarshpatil-dev) | Personal portfolio and development showcase | React, TypeScript, Tailwind |
+| [**UI Inspirations**](https://github.com/adarshpatil-07/ui-inspirations) | Collection of interface experiments and design ideas | HTML, CSS |
+| [**Miyuki**](https://github.com/adarshpatil-07/miyuki) | A Japanese-inspired atmospheric web experience | HTML, CSS, JavaScript |
+| **Ask Kafka** | Book-powered conversations with philosophical writers | Python, FastAPI, RAG |
 
 ---
 
