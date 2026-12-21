@@ -9,11 +9,7 @@
 <p align="center">
   <a href="https://gitshine.com/stats/adarshpatil-07">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58AAB0&background=00000000&center=true&vCenter=true&width=520&lines=Full+Stack+Developer+%F0%9F%9A%80;Open+Source+Contributor+%26+Builder+%F0%9F%92%BB;Exploring+AI+Agents+%26+Modern+Systems+%E2%9A%A1" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://gitshine.com/stats/adarshpatil-07"><img src="https://img.shields.io/badge/GitShine-Profile_%26_Stats-58aab0?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="GitShine" /></a>
+  
   <img src="https://komarev.com/ghpvc/?username=adarshpatil-07&label=Profile%20Views&color=58aab0&labelColor=0d1117&style=for-the-badge" alt="Profile Views" />
 </p>
 
