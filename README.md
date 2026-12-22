@@ -1,124 +1,163 @@
-<!-- BANNER -->
-<p align="center">
-  <img width="1600" height="270" alt="image" src="https://github.com/user-attachments/assets/8c103d4d-83d3-494c-8267-09d0f20c54ac" />
- <width="100%" alt="Adarsh Patil Banner" />
- </p>
+<!-- ==================== HEADER ==================== -->
 
-<h1 align="center">Adarsh Patil</h1>
+<div align="center">
 
-<p align="center">
-  <a href="https://gitshine.com/stats/adarshpatil-07">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58AAB0&background=00000000&center=true&vCenter=true&width=520&lines=Full+Stack+Developer+%F0%9F%9A%80;Open+Source+Contributor+%26+Builder+%F0%9F%92%BB;Exploring+AI+Agents+%26+Modern+Systems+%E2%9A%A1" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:30363d&height=190&section=header&text=Adarsh%20Patil&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20Open-Source%20Contributor&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+
+<a href="https://adarshpatil.runs-on.dev">
   
-<p align="center">
-  <a href="https://www.linkedin.com/in/adarshpatil07/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-  <a href="mailto:adarshpatil.tech07@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-  <a href="https://leetcode.com/u/adarshpatil07/"><img src="https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
-  <a href="https://codeforces.com/profile/adarshpatil.tech07"><img src="https://img.shields.io/badge/Codeforces-0d1117?style=for-the-badge&logo=codeforces&logoColor=1F8ACB" alt="Codeforces" /></a>
-  <a href="https://x.com/AdarshBuilds07"><img src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-</p>
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-161b22?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/adarshpatil07/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+</a>
+<a href="mailto:adarshpatil.tech07@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+</a>
+<a href="https://x.com/AdarshBuilds07">
+  <img src="https://img.shields.io/badge/X-Follow-161b22?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=adarshpatil-07&style=flat-square&color=30363d&label=PROFILE+VIEWS" />
+
+</div>
 
 ---
 
-## Hey, I'm Adarsh
+## `whoami`
 
-Computer Engineering student from Nagpur. I build full-stack stuff, mess around with AI agents, and try to contribute to open source whenever I can.
+I'm **Adarsh**, a Computer Engineering student from Nagpur, India.
 
-- 🔭 Building with `React`, `TanStack Start`, `FastAPI` and `Django`
-- 🤖 Poking at `LangChain`, RAG, vector DBs and AI agents
-- 📚 Off the keyboard: philosophy, books, writing, and chess
-- 🤝 Always up for open source collabs, and I'm hunting for an internship too
+I enjoy building software, experimenting with ideas, and understanding how things work under the hood. My interests currently revolve around full-stack development, AI-powered applications, backend systems, and open source.
 
-I like taking an idea from a random thought all the way to something live on the internet.
+- Building full-stack applications and AI-powered tools.
+- Exploring agentic workflows, RAG, and LLM integrations.
+- Learning through projects, experimentation, and open-source contributions.
+- Practising problem-solving and DSA.
 
----
-
-## Tech Stack
-
-**Languages**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="36" alt="TypeScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="36" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="36" alt="C"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="36" alt="C++"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="36" alt="SQL"/>
-</p>
-
-**Full Stack**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="36" alt="React"/>
-  <img src="https://cdn.simpleicons.org/reactquery/FF4154" height="36" alt="TanStack"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="36" alt="Tailwind CSS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="36" alt="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="36" alt="CSS3"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="36" alt="Node.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="36" alt="Django"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="36" alt="FastAPI"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="36" alt="PostgreSQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="36" alt="MongoDB"/>
-</p>
-
-**AI / ML**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="36" alt="NumPy"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="36" alt="Pandas"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="36" alt="Scikit-learn"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="36" alt="Matplotlib"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="36" alt="TensorFlow"/>
-  <img src="https://cdn.simpleicons.org/langchain/58AAB0" height="36" alt="LangChain"/>
-</p>
-
-**Tools & Deployment**
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="36" alt="GitHub Actions"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="36" alt="Docker"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="36" alt="Linux"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vite/vite-original.svg" height="36" alt="Vite"/>
-  <img src="https://cdn.simpleicons.org/vercel/FFFFFF" height="36" alt="Vercel"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="36" alt="Figma"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="36" alt="Canva"/>
-</p>
+Outside of development: cinema, books, philosophy, anime, and chess.
 
 ---
 
-### Selected Projects
+### Featured work
 
-| Project | Description | Stack |
-|:--|:--|:--|
-| [**NutriScan**](https://github.com/adarshpatil-07/NutriScan-An-AI-Assisted-Smart-Food-Label-Scanner) | AI-assisted food label and ingredient analysis | Next.js, TypeScript, AI |
-| [**SelfHeal Agent**](https://github.com/adarshpatil-07/selfheal-agent) | Agentic system for investigating failures and verifying service recovery | Python, FastAPI, Docker |
-| [**Portfolio**](https://github.com/adarshpatil-07/adarshpatil-dev) | Personal portfolio and development showcase | React, TypeScript, Tailwind |
-| [**UI Inspirations**](https://github.com/adarshpatil-07/ui-inspirations) | Collection of interface experiments and design ideas | HTML, CSS |
-| [**Miyuki**](https://github.com/adarshpatil-07/miyuki) | A Japanese-inspired atmospheric web experience | HTML, CSS, JavaScript |
-| **Ask Kafka** | Book-powered conversations with philosophical writers | Python, FastAPI, RAG |
+| Project | Description | |
+|:--|:--|:--:|
+| **SelfHeal Agent** | Operator-supervised agent that investigates service failures, plans authorised recovery, and verifies the actual user journey. | [Source](https://github.com/adarshpatil-07/selfheal-agent) |
+| **NutriScan** | Food label scanner combining browser-based OCR, nutrition parsing, dietary profiles, and AI explanations. | [Live](https://getnutriscan.vercel.app/) |
+| **Miyuki** | An atmospheric Japanese winter village experience with dynamic snowfall and ambient audio. | [Live](https://miyuki-one.vercel.app/) |
+| **Philosopher AI** | Book-grounded conversations with literary and philosophical figures using RAG. | [Source](https://github.com/adarshpatil-07/philosopher-ai) |
+| **RAG Document Q&A** | Ask questions across PDFs using LangChain, ChromaDB, and Gemini citations. | [Live](https://adarsh-rag-chatbot.streamlit.app/) |
+| **UI Inspirations** | A collection of interface experiments, components, animations, and design ideas. | [Source](https://github.com/adarshpatil-07/ui-inspirations) |
+
+[Explore all my repositories →](https://github.com/adarshpatil-07?tab=repositories)
 
 ---
 
-## GitHub Stats
+## Tech stack
 
-<p align="center">
-  <a href="https://gitshine.com/stats/adarshpatil-07">
-    <img src="https://gitshine.com/card/adarshpatil-07?theme=dark" alt="Adarsh's GitHub Stats" width="100%" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=adarshpatil-07&theme=dark&background=0d1117&ring=58aab0&fire=58aab0&currStreakLabel=58aab0&hide_border=true" height="170" alt="Streak Stats" />
-  
+### Languages
+
+<img src="https://skillicons.dev/icons?i=python,ts,js,c,cpp,sql&theme=dark" />
+
+### Frontend & Backend
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,django,fastapi&theme=dark" />
+
+### Databases & AI/ML
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,tensorflow&theme=dark" />
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vite,figma&theme=dark" />
+
+</div>
+
 ---
 
-## 📬 Say Hi
+## Open source
 
-Got an open source idea, a project to build, or just want to talk books, philosophy or chess? Ping me on [LinkedIn](https://www.linkedin.com/in/adarshpatil07/), [X](https://x.com/AdarshBuilds07) or [email](mailto:adarshpatil.tech07@gmail.com).
+I enjoy contributing to projects beyond my own repositories and learning from the people who build and maintain them.
 
-<p align="center">
-  <b><i>"Talk is cheap. Show me the code."</i></b>
-  <br>
-  — Linus Torvalds
-</p>
+**Some contributions:**
+
+| Project | Contribution | |
+|:--|:--|:--:|
+| [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | Added GitHub Copilot installation instructions across 9 README files. | [PR #756](https://github.com/Egonex-AI/Understand-Anything/pull/756) |
+| [KanaDojo](https://github.com/lingdojo/kana-dojo) | Added a Japanese fact and a Kansai dialect entry to the learning content. | [PR #34256](https://github.com/lingdojo/kana-dojo/pull/34256) |
+
+Both contributions were merged.
+
+Currently participating in **Social Winter of Code (SWOC)**.
+
+---
+
+## GitHub activity
+
+<div align="center">
+
+<a href="https://github.com/adarshpatil-07">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=adarshpatil-07&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true" />
+</a>
+<a href="https://github.com/adarshpatil-07">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adarshpatil-07&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+</a>
+
+<img src="https://streak-stats.demolab.com?user=adarshpatil-07&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+## Writing
+
+I occasionally write about things I learn while exploring development and open source.
+
+- [4 Easy GitHub Achievements You Can Earn as a Beginner](https://adarshpatil07.medium.com/4-easy-github-achievements-you-can-earn-as-a-beginner-6dfe7cd5b91b?sharedUserId=adarshpatil07) — Medium
+
+---
+
+## Beyond the terminal
+
+A few things I enjoy when I'm not building something:
+
+- **Cinema** — stories, unconventional narratives, and plot twists.
+- **Books & philosophy** — Kafka, Dostoevsky, and ideas worth thinking about.
+- **Anime & manga** — always adding something to the watchlist.
+- **Chess** — still working on that rating.
+
+---
+
+## Connect
+
+<div align="center">
+
+<a href="https://github.com/adarshpatil-07">
+  <img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/adarshpatil07/">
+  <img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+</a>
+<a href="https://leetcode.com/u/adarshpatil07/">
+  <img src="https://img.shields.io/badge/LeetCode-161b22?style=for-the-badge&logo=leetcode&logoColor=FFA116" />
+</a>
+<a href="https://codeforces.com/profile/adarshpatil.tech07">
+  <img src="https://img.shields.io/badge/Codeforces-161b22?style=for-the-badge&logo=codeforces&logoColor=1F8ACB" />
+</a>
+<a href="https://x.com/AdarshBuilds07">
+  <img src="https://img.shields.io/badge/X-161b22?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+<a href="https://adarshpatil07.medium.com/">
+  <img src="https://img.shields.io/badge/Medium-161b22?style=for-the-badge&logo=medium&logoColor=white" />
+</a>
+
+<br />
+
+**Open to interesting projects, collaborations, and learning opportunities.**
+
+<sub>Built with curiosity and a lot of trial and error.</sub>
+
+</div>
