@@ -156,8 +156,6 @@ A few things I enjoy when I'm not building something:
 
 <br />
 
-**Open to interesting projects, collaborations, and learning opportunities.**
-
-<sub>Built with curiosity and a lot of trial and error.</sub>
+<sub>Talk is cheap. Show me the code.</sub>
 
 </div>
