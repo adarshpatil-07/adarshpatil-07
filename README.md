@@ -5,20 +5,17 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:30363d&height=190&section=header&text=Adarsh%20Patil&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20Open-Source%20Contributor&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
 
 <a href="https://adarshpatil.runs-on.dev">
-  
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-161b22?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/adarshpatil07/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+  <img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
 </a>
 <a href="mailto:adarshpatil.tech07@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+  <img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335" />
 </a>
 <a href="https://x.com/AdarshBuilds07">
-  <img src="https://img.shields.io/badge/X-Follow-161b22?style=for-the-badge&logo=x&logoColor=white" />
+  <img src="https://img.shields.io/badge/X-161b22?style=for-the-badge&logo=x&logoColor=white" />
 </a>
-
-<img src="https://komarev.com/ghpvc/?username=adarshpatil-07&style=flat-square&color=30363d&label=PROFILE+VIEWS" />
 
 </div>
 
