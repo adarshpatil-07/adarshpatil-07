@@ -85,6 +85,7 @@ I enjoy contributing to projects beyond my own repositories and learning from th
 | Project | Contribution | |
 |:--|:--|:--:|
 | [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | Added GitHub Copilot installation instructions across 9 README files. | [PR #756](https://github.com/Egonex-AI/Understand-Anything/pull/756) |
+| [GitCompare](https://github.com/Kuldeeep18/gitcompare) | Improved search input accessibility with accessible labels, descriptive clear-button labels, and visible keyboard focus indicators. | [PR #68](https://github.com/Kuldeeep18/gitcompare/pull/68) |
 | [KanaDojo](https://github.com/lingdojo/kana-dojo) | Added a Japanese fact and a Kansai dialect entry to the learning content. | [PR #34256](https://github.com/lingdojo/kana-dojo/pull/34256) |
 
 Both contributions were merged.
