@@ -44,7 +44,6 @@ Outside of development: cinema, books, philosophy, anime, and chess.
 | **NutriScan** | Food label scanner combining browser-based OCR, nutrition parsing, dietary profiles, and AI explanations. | [Live](https://getnutriscan.vercel.app/) |
 | **Miyuki** | An atmospheric Japanese winter village experience with dynamic snowfall and ambient audio. | [Live](https://miyuki-one.vercel.app/) |
 | **Philosopher AI** | Book-grounded conversations with literary and philosophical figures using RAG. | [Source](https://github.com/adarshpatil-07/philosopher-ai) |
-| **RAG Document Q&A** | Ask questions across PDFs using LangChain, ChromaDB, and Gemini citations. | [Live](https://adarsh-rag-chatbot.streamlit.app/) |
 | **Dependency Risk Analyzer** | An npm dependency analysis tool for identifying known vulnerabilities, exploring dependency relationships, and analyzing structural risks. | [Source](https://github.com/adarshpatil-07/dependency-risk-analyzer) |
 | **UI Inspirations** | A collection of interface experiments, components, animations, and design ideas. | [Source](https://github.com/adarshpatil-07/ui-inspirations) |
 
